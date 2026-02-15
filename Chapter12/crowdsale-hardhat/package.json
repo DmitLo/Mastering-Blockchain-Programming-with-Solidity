@@ -1,0 +1,29 @@
+{
+  "name": "crowdsale-hardhat",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "hardhat": "^2.22.0",
+    "openzeppelin-solidity": "^3.4.2",
+    "solc": "^0.8.22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/PacktPublishing/Mastering-Solidity.git"
+  },
+  "type": "module",
+  "dependencies": {
+    "chai": "^4.5.0",
+    "contracts": "^0.4.0"
+  }
+}

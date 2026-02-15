@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a5cbc74b-bf34-43ad-8d26-cdab3e23af2a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Chapter11/zeppelinos(hardhat)/contracts/StableToken_v1.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Chapter11/zeppelinos(hardhat)/contracts/StableToken_v2.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/migrations/1_initial_migration.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/migrations/2_deployCrowdsale.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/MSTCrowdsale.test.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/MSTToken.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Chapter05/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Chapter05/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Chapter06/LintersTutorial/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Chapter06/LintersTutorial/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Chapter06/LintersTutorial/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Chapter06/LintersTutorial/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Chapter10/MultiSigWallet" beforeDir="false" afterPath="$PROJECT_DIR$/../../Chapter10/MultiSigWallet" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="38tcGrRXP5LccG22M0vMexp4A2g" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/dzmitry/WebstormProjects/Mastering-Blockchain-Programming-with-Solidity/Chapter12/crowdsale-hardhat/contracts/utils&quot;,
+    &quot;nodejs.mocha.mocha_node_package_dir&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/contracts/utils" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/contracts/token/ERC20/extensions" />
+      <recent name="$PROJECT_DIR$/scripts" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="as ERC20Detailed" type="mocha-javascript-test-runner" temporary="true" nameIsGenerated="true">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <mocha-package />
+      <working-directory>$PROJECT_DIR$</working-directory>
+      <pass-parent-env>true</pass-parent-env>
+      <ui>bdd</ui>
+      <extra-mocha-options />
+      <test-kind>SUITE</test-kind>
+      <test-file>$PROJECT_DIR$/test/MSTToken.js</test-file>
+      <test-names>
+        <name value="as ERC20Detailed" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Mocha.as ERC20Detailed" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a5cbc74b-bf34-43ad-8d26-cdab3e23af2a" name="Changes" comment="" />
+      <created>1769622214602</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769622214602</updated>
+      <workItem from="1769622215822" duration="269000" />
+      <workItem from="1769622629655" duration="43142000" />
+      <workItem from="1770142689650" duration="20000" />
+      <workItem from="1770142854586" duration="22933000" />
+      <workItem from="1770820535335" duration="131000" />
+      <workItem from="1770821127633" duration="2188000" />
+      <workItem from="1770909009530" duration="13000" />
+      <workItem from="1770909055299" duration="24000" />
+      <workItem from="1770909084780" duration="900000" />
+      <workItem from="1770923648640" duration="2092000" />
+      <workItem from="1770981431085" duration="1222000" />
+      <workItem from="1771059295532" duration="79000" />
+      <workItem from="1771091971313" duration="6176000" />
+      <workItem from="1771111219987" duration="666000" />
+      <workItem from="1771145042020" duration="3176000" />
+      <workItem from="1771149647645" duration="710000" />
+      <workItem from="1771185820320" duration="2523000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
